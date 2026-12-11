@@ -1,6 +1,7 @@
 import { BrowserRouter, Navigate, Route, Routes } from "react-router"
 import { AuthLayout } from "@/components/AuthLayout"
 import { PostList } from "@/components/PostList"
+import { PostEditor } from "@/components/PostEditor"
 import { Login } from "@/components/Login"
 
 export function App() {
@@ -10,6 +11,8 @@ export function App() {
         <Route path="/login" element={<Login />} />
         <Route element={<AuthLayout />}>
           <Route path="/posts" element={<PostList />} />
+          <Route path="/new" element={<PostEditor />} />
+          <Route path="/posts/:slug/edit" element={<PostEditor />} />
         </Route>
         <Route path="*" element={<Navigate to="/posts" replace />} />
       </Routes>
