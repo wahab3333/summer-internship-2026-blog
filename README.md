@@ -11,6 +11,18 @@ Inspired by a Vite + shadcn + Tiptap blog starter, but with working persistence.
 - Light/dark theme
 - Everything is saved in `localStorage` (no backend)
 
+## Screenshots
+
+| Login | Posts |
+| --- | --- |
+| ![Login](docs/screenshots/01-login.png) | ![Posts](docs/screenshots/02-posts.png) |
+
+| Editor | Post page |
+| --- | --- |
+| ![Editor](docs/screenshots/03-editor.png) | ![Post](docs/screenshots/04-post.png) |
+
+![Dark mode](docs/screenshots/05-dark.png)
+
 ## Run
 ```bash
 npm install
