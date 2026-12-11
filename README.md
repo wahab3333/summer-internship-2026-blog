@@ -1,6 +1,6 @@
 # Inkwell CMS
 
-A small blog CMS built with React, TypeScript, Vite, Tailwind CSS v4, Jotai, React Router and Tiptap.
+A small blog CMS built with React, JavaScript, Vite, Tailwind CSS v4, Jotai, React Router and Tiptap.
 Inspired by a Vite + shadcn + Tiptap blog starter, but with working persistence.
 
 ## Features

@@ -1,4 +1,4 @@
-export function slugify(text: string): string {
+export function slugify(text) {
   return (
     text
       .toLowerCase()
@@ -8,7 +8,7 @@ export function slugify(text: string): string {
   )
 }
 
-export function uniqueSlug(base: string, taken: string[]): string {
+export function uniqueSlug(base, taken) {
   let slug = slugify(base)
   let n = 2
   while (taken.includes(slug)) slug = `${slugify(base)}-${n++}`

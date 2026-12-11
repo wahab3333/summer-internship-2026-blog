@@ -6,7 +6,7 @@ import { postsAtom } from "@/store/posts"
 export function PostList() {
   const posts = useAtomValue(postsAtom)
   const [query, setQuery] = useState("")
-  const [tag, setTag] = useState<string | null>(null)
+  const [tag, setTag] = useState(null)
 
   const tags = useMemo(() => [...new Set(posts.flatMap((p) => p.tags))].sort(), [posts])
   const shown = posts.filter(

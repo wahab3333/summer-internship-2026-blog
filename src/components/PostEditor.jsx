@@ -12,7 +12,7 @@ const btn = "rounded border px-2 py-1 text-sm dark:border-stone-700"
 export function PostEditor() {
   const { slug } = useParams()
   const existing = useAtomValue(postsAtom).find((p) => p.slug === slug)
-  const user = useAtomValue(userAtom)!
+  const user = useAtomValue(userAtom)
   const save = useSetAtom(savePostAtom)
   const navigate = useNavigate()
 
